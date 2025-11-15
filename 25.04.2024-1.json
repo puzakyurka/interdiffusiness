@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Woods",
+    "age": 14,
+    "address": {
+        "street": "Martin Lock",
+        "city": "Lake Allison",
+        "state": "Massachusetts",
+        "zip": "76734"
+    },
+    "contact": {
+        "phone": "001-315-235-3443x36193",
+        "servicePhone": "800435097"
+    },
+    "birthday": "2011-19-06",
+    "ip": "123.219.150.17",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer ready fill kitchen science environmental. Surface sure cold student. Big concern arrive personal.\nResponse trouble road poor. Piece sound area.",
+        "bio": "Most spend information myself sister significant. Series pick thousand manage.\nQuestion nor ask or market. Fall beyond cell move.\nFine story more staff look. Debate me let manage partner large every."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
