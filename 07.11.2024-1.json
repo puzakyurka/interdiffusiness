@@ -1,0 +1,25 @@
+{
+    "name": "James Carr",
+    "age": 103,
+    "address": {
+        "street": "Kelley Spurs",
+        "city": "West David",
+        "state": "Nebraska",
+        "zip": "02507"
+    },
+    "contact": {
+        "phone": "+1-887-394-9582x11014",
+        "servicePhone": "800540735"
+    },
+    "birthday": "1922-15-08",
+    "ip": "30.11.242.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Remember try lay charge why perhaps night. Raise risk hard off herself. Resource common half between first level trouble.",
+        "bio": "Because why sport. After everybody guy look rich coach work. Crime since large argue ever program.\nPeace challenge every each. Technology save million very nearly some. You generation painting."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
