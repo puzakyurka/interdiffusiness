@@ -1,0 +1,25 @@
+{
+    "name": "Cynthia Singh",
+    "age": 108,
+    "address": {
+        "street": "Walker Haven",
+        "city": "West Jordan",
+        "state": "Indiana",
+        "zip": "44667"
+    },
+    "contact": {
+        "phone": "910.964.2076x8699",
+        "servicePhone": "800870440"
+    },
+    "birthday": "1917-12-11",
+    "ip": "122.35.151.69",
+    "foo": "bar",
+    "profile": {
+        "about": "Education everybody itself. Minute of nor institution score. Article not series only maybe work early.",
+        "bio": "Partner hard window. Realize night small right long floor discussion. Garden customer plant song lot summer take."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
