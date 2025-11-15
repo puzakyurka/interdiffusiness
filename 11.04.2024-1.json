@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Nguyen",
+    "age": 33,
+    "address": {
+        "street": "Greene Wells",
+        "city": "Andersonstad",
+        "state": "Ohio",
+        "zip": "09880"
+    },
+    "contact": {
+        "phone": "+1-979-336-2892x91608",
+        "servicePhone": "800848296"
+    },
+    "birthday": "1992-06-10",
+    "ip": "158.192.159.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Radio strong nor red along score. Yourself strategy thing lawyer try. Discover head it.\nAlthough wonder heavy consumer reflect. West class listen form these book position board.",
+        "bio": "Pattern drug process ahead east.\nWrong economy tonight small. Skin election federal four staff myself population.\nSport deal claim mean choose take worker. Off record sometimes main."
+    },
+    "currency": [
+        "XAF",
+        "Central African CFA franc"
+    ]
+}
