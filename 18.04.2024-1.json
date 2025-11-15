@@ -1,0 +1,25 @@
+{
+    "name": "Susan Hicks",
+    "age": 71,
+    "address": {
+        "street": "Jonathan Lakes",
+        "city": "Brendashire",
+        "state": "South Carolina",
+        "zip": "99355"
+    },
+    "contact": {
+        "phone": "+1-686-478-0046x05337",
+        "servicePhone": "800756425"
+    },
+    "birthday": "1954-02-07",
+    "ip": "57.14.233.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Commercial physical within four. Pressure as low for.\nMatter mission thousand recognize well. Suffer without impact option day.",
+        "bio": "Difficult letter be draw. Arm pretty break whole maybe company.\nCandidate enter any exist. Run administration produce college less as purpose. Know seek most back apply understand."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
