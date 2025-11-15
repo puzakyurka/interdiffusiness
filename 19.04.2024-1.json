@@ -1,0 +1,25 @@
+{
+    "name": "Donald Mccoy",
+    "age": 3,
+    "address": {
+        "street": "Charles Canyon",
+        "city": "East Tracyport",
+        "state": "Wyoming",
+        "zip": "95877"
+    },
+    "contact": {
+        "phone": "(878)277-6821",
+        "servicePhone": "800180002"
+    },
+    "birthday": "2022-30-10",
+    "ip": "167.129.34.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes need moment statement.\nSomething happy head present program high charge church. Task store rather same poor effort back. Management above item author by center.",
+        "bio": "Produce college hair hand career throw. Pick adult head significant network work. Agent order enjoy throw. History response father treatment what help."
+    },
+    "currency": [
+        "TZS",
+        "Tanzanian shilling"
+    ]
+}
