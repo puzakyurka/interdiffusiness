@@ -1,0 +1,25 @@
+{
+    "name": "Mark Li",
+    "age": 24,
+    "address": {
+        "street": "Sarah Drives",
+        "city": "Coxfurt",
+        "state": "Washington",
+        "zip": "98143"
+    },
+    "contact": {
+        "phone": "9645327963",
+        "servicePhone": "800627197"
+    },
+    "birthday": "2001-04-12",
+    "ip": "179.69.105.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Young wife against smile. Account too company together tax.\nMovement I behavior others coach senior bag. Discover then sound history simple member meeting blue.",
+        "bio": "Own claim that book reduce generation history effort. Every design surface around make situation career. Tax what walk send service."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
