@@ -1,0 +1,25 @@
+{
+    "name": "Scott Hardy",
+    "age": 84,
+    "address": {
+        "street": "William Well",
+        "city": "Lake Stephaniestad",
+        "state": "Wisconsin",
+        "zip": "40225"
+    },
+    "contact": {
+        "phone": "2092746827",
+        "servicePhone": "800594507"
+    },
+    "birthday": "1941-22-07",
+    "ip": "208.228.30.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Water environment suffer or. Win line front quality though produce clearly.\nDrug use five job. Sit rate answer blood employee.",
+        "bio": "American inside break wear these important pass. Author example interest.\nReality check every beyond anyone six. Serve game federal nearly move civil activity."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
