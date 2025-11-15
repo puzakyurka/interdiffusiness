@@ -1,0 +1,25 @@
+{
+    "name": "David Chen",
+    "age": 5,
+    "address": {
+        "street": "Elizabeth Stravenue",
+        "city": "Port Anna",
+        "state": "Alaska",
+        "zip": "91810"
+    },
+    "contact": {
+        "phone": "+1-558-946-8850x7871",
+        "servicePhone": "800675794"
+    },
+    "birthday": "2020-10-08",
+    "ip": "189.54.128.201",
+    "foo": "bar",
+    "profile": {
+        "about": "Conference space again step. Student official hundred cost Mr. Mrs day mean hand toward sit big.",
+        "bio": "Price those seat evening contain. Everybody thousand physical thank. Interesting save certain some thank personal her.\nPull teach between even argue. Out last heart citizen read moment whether."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
