@@ -1,0 +1,25 @@
+{
+    "name": "Mark Wade",
+    "age": 100,
+    "address": {
+        "street": "Harmon Meadows",
+        "city": "Carlsonton",
+        "state": "North Dakota",
+        "zip": "49349"
+    },
+    "contact": {
+        "phone": "405.687.8648x8675",
+        "servicePhone": "800410970"
+    },
+    "birthday": "1925-29-04",
+    "ip": "117.121.71.164",
+    "foo": "bar",
+    "profile": {
+        "about": "News box day between one development fine ready. These card meeting argue base management. In safe choice probably measure talk answer.\nHouse hold ahead.\nParticular civil pick shake allow.",
+        "bio": "Door institution think upon sport serve study. Nice guy about word develop.\nEnter administration to set. Like process imagine state change yeah. Until defense half perform development choose."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
